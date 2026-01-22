@@ -1,0 +1,142 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FFF8F2;
+    color: #333;
+}
+
+
+.hero {
+    background: url("Section (3).png") center/cover no-repeat;
+    height: 60vh; 
+    padding: 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+.btn-book,
+.btn-hero {
+    background: #FF6B35;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-book:hover,
+.btn-hero:hover {
+    opacity: 0.9;
+}
+
+.hero-content {
+    text-align: center;
+    margin-top: 120px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+
+.featured {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.featured h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #D35400;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.menu-list {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.menu-list h2 {
+    font-size: 30px;
+    color: #D35400;
+    margin-bottom: 15px;
+}
+
+.menu-items {
+    display: inline-flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.menu-items span {
+    background: #fff;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid #E0E0E0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-items span:hover {
+    background: #FFEBE6;
+    border-color: #FF6B35;
+}
